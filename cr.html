@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>
+        JavaScript CRUD Example Tutorial
+    </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+			<div class="container" style="justify-content: center;">
+                <form action="Billdata" onsubmit="event.preventDefault();onFormSubmit();" autocomplete="off">
+                    <div>
+                        <label>Product Name</label><label class="validation-error hide" id="fullNameValidationError">   </label>
+                        <input type="text" name="proName" id="proName">
+                    </div>
+                    <div>
+                        <label>Product Quntity</label>
+                        <input type="text" name="proq" id="proq">
+                    </div>
+                    <div>
+                        <label>Product Price</label>
+                        <input type="text" name="pprice" id="pprice">
+                    </div>
+                        <button class="btn btn-outline-success">Add Into List</button>
+                </form>
+		</div>
+		<br/>
+		<div class = "table">
+                <table class="list" id="proList">
+                    <thead>
+                        <tr>
+                            <th scope="col">Product Name</th>
+                            <th scope="col">Product Quntity</th>
+                            <th scope="col">Product Price</th>
+                            <th scope="col">Total</th>
+                            <th scope="col">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+                </table>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>
